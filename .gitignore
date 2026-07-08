@@ -1,0 +1,15 @@
+.env
+.kite_access_token
+trades_ledger.json
+paper_trades.json
+fundamentals_cache.json
+calibration_cache.json
+dashboard_server.log
+run.log
+run.log.1
+reminder.log
+test2.log
+.DS_Store
+venv/
+__pycache__/
+*.pyc
